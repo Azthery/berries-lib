@@ -1,0 +1,14 @@
+:host {
+    position: absolute;
+    display: flex;
+    
+    .click-menu{
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid #161616;
+        border-radius: 5px;
+        width: 250px;
+        background-color: #363434;
+    }
+}
