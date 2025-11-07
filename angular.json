@@ -91,6 +91,37 @@
           }
         }
       }
+    },
+    "berries-lib": {
+      "projectType": "library",
+      "schematics": {
+        "@schematics/angular:component": {
+          "style": "scss"
+        }
+      },
+      "root": "projects/berries-lib",
+      "sourceRoot": "projects/berries-lib/src",
+      "prefix": "ber",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/berries-lib/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/berries-lib/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:karma",
+          "options": {
+            "tsConfig": "projects/berries-lib/tsconfig.spec.json"
+          }
+        }
+      }
     }
   }
 }

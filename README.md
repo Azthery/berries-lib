@@ -57,3 +57,59 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## Library: `berries-lib`
+
+This workspace includes an Angular library generated with Angular 20.
+
+- Location: `projects/berries-lib`
+- Public API: `projects/berries-lib/src/public-api.ts`
+- Build output: `dist/berries-lib`
+
+### Build the library
+
+```bash
+npx ng build berries-lib
+```
+
+### Use the library inside the app
+
+1. Build the library at least once (see above). The workspace `tsconfig.json` maps the import path `berries-lib` to the built output under `dist/`.
+2. Import and use its standalone component in your app:
+
+```ts
+// src/app/app.ts
+import { BerriesLib } from 'berries-lib';
+
+@Component({
+	imports: [BerriesLib]
+})
+export class App {}
+```
+
+```html
+<!-- src/app/app.html -->
+<lib-berries-lib></lib-berries-lib>
+```
+
+### Generate library artifacts
+
+You can scaffold new pieces inside the library project by passing `--project=berries-lib`:
+
+```bash
+npx ng generate component hello --project=berries-lib --export
+npx ng generate service api --project=berries-lib
+```
+
+The `--export` flag adds the component to the library's public API so it can be imported by consumers.
+
+### Publish the library (optional)
+
+After building, you can publish the library package from `dist/berries-lib` to a registry like npm:
+
+```bash
+cd dist/berries-lib
+npm publish --access public
+```
+
+Make sure you have an npm account and the package name in `projects/berries-lib/package.json` is unique on the registry.
