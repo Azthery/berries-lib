@@ -1,0 +1,44 @@
+@use "../../assets/tokens/colors" as *;
+
+:host {
+    font-family: inherit;
+    padding: .5rem 1rem;
+    border-radius: 16px;
+    border: 1px solid $ber-color-blueberry--300;
+    font-weight: 500;
+}
+
+// Type
+:host(.bsd-button-type--filled) {
+    background-color: $ber-color-blueberry--100;
+    color: white;
+    &:hover {
+        background-color: $ber-color-blueberry--200;
+        cursor: pointer;
+    }
+}
+
+:host(.bsd-button-type--outline) {
+    
+}
+
+:host(.bsd-button-type--tonal) {
+    
+}
+
+:host(.bsd-button-type--link) {
+    
+}
+
+:host(.bsd-button-type--simple) {
+    
+}
+
+// Size
+:host(.bsd-button-size--small) {
+    
+}
+
+:host(.bsd-button-size--normal) {
+    font-size: 1rem;
+}

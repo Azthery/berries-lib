@@ -5,7 +5,7 @@ import { BerButton, ClickMenu, ClickMenuButton } from '@berries-lib';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, BerriesLib, BerButton, ClickMenu, ClickMenuButton],
+  imports: [BerButton, ClickMenu, ClickMenuButton],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
