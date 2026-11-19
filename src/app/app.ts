@@ -1,6 +1,7 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { BerButton, BerriesLib, ClickMenu, ClickMenuButton } from 'berries-lib';
+import { BerriesLib } from '@berries-lib';
+import { BerButton, ClickMenu, ClickMenuButton } from '@berries-lib';
 
 @Component({
   selector: 'app-root',
