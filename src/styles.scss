@@ -1,1 +1,10 @@
-/* You can add global styles to this file, and also import other style files */
+@use '../projects/berries-lib/src/lib/assets/fonts/_fonts';
+
+:root {
+  --ber-font-family: 'Open Sans', sans-serif;
+}
+
+html,
+body {
+  font-family: var(--ber-font-family);
+}
