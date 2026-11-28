@@ -1,0 +1,11 @@
+@for (item of colors; track $index) {
+    <div class="color-item">
+      <div class="color-box" [style.background-color]="item.hex"></div>
+
+      <div class="color-info">
+        <!-- <span class="color-name">{{item.nombre}}</span> -->
+        <span class="color-name">{{item.nombre.slice(10, -1)}}</span>
+        <span class="color-hex">{{item.hex}}</span>
+      </div>
+    </div>
+}
