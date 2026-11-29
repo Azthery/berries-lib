@@ -1,0 +1,16 @@
+<header class="menu-header">
+  <button
+    type="button"
+    class="menu-header__toggle"
+    [attr.aria-expanded]="sidebarOpen()"
+    aria-controls="documentation-sidebar"
+    [attr.aria-label]="sidebarOpen() ? 'Cerrar menú lateral' : 'Abrir menú lateral'"
+    (click)="toggleSidebar.emit()"
+  >
+    <span class="menu-header__toggle-icon" aria-hidden="true">
+      {{ sidebarOpen() ? '×' : '☰' }}
+    </span>
+  </button>
+
+  <h1 class="menu-header__title">Berries sistema de diseño - libreria angular</h1>
+</header>

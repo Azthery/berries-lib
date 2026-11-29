@@ -1,0 +1,41 @@
+.menu-header {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0 1.5rem;
+  box-sizing: border-box;
+  border-bottom: 1px solid #dfe3ed;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.menu-header__toggle {
+  width: 40px;
+  height: 40px;
+  display: inline-grid;
+  place-items: center;
+  border: 0;
+  border-radius: 10px;
+  background: #383a84;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.menu-header__toggle:hover {
+  background: #494d94;
+}
+
+.menu-header__toggle-icon {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.menu-header__title {
+  margin: 0;
+  color: #1b2b44;
+  font-size: 1.125rem;
+  line-height: 1.25;
+}

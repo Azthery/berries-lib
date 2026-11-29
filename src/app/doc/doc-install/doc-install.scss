@@ -1,0 +1,28 @@
+.doc-install {
+  max-width: 960px;
+  color: #1b2b44;
+}
+
+.doc-install__title,
+.doc-install__section-title {
+  margin-top: 0;
+}
+
+.doc-install__description {
+  color: #313f5d;
+  line-height: 1.7;
+}
+
+.doc-install__section {
+  margin-top: 1.5rem;
+}
+
+.doc-install__code {
+  margin: 0;
+  padding: 1rem;
+  overflow-x: auto;
+  border: 1px solid #dfe3ed;
+  border-radius: 12px;
+  background: #111821;
+  color: #f5f9e9;
+}

@@ -1,15 +1,18 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { BerriesLib } from '@berries-lib';
-import { BerButton, ClickMenu, ClickMenuButton } from '@berries-lib';
-import { DocColors } from './doc/doc-colors/doc-colors';
+import { MenuHeader } from './core/menu/menu-header/menu-header';
+import { MenuSidebar } from './core/menu/menu-sidebar/menu-sidebar';
 
 @Component({
   selector: 'app-root',
-  imports: [BerButton, ClickMenu, ClickMenuButton, DocColors],
+  imports: [RouterOutlet, MenuHeader, MenuSidebar],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
 export class App {
-  protected readonly title = signal('berries');
+  protected readonly sidebarOpen = signal(true);
+
+  protected toggleSidebar(): void {
+    this.sidebarOpen.update((open) => !open);
+  }
 }

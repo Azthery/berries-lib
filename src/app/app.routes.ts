@@ -1,3 +1,48 @@
 import { Routes } from '@angular/router';
 
-export const routes: Routes = [];
+export const routes: Routes = [
+  { path: '', pathMatch: 'full', redirectTo: 'inicio/install' },
+  {
+    path: 'inicio',
+    children: [
+      {
+        path: 'install',
+        loadComponent: () =>
+          import('./doc/doc-install/doc-install').then((component) => component.DocInstall),
+      },
+      { path: '', pathMatch: 'full', redirectTo: 'install' },
+    ],
+  },
+  {
+    path: 'assets',
+    children: [
+      {
+        path: 'colors',
+        loadComponent: () =>
+          import('./doc/doc-colors/doc-colors').then((component) => component.DocColors),
+      },
+      { path: '', pathMatch: 'full', redirectTo: 'colors' },
+    ],
+  },
+  {
+    path: 'utilidades',
+    loadComponent: () =>
+      import('./doc/doc-page/doc-page').then((component) => component.DocPage),
+    data: {
+      title: 'Utilidades',
+      description: 'Funciones y ayudas reutilizables para construir interfaces consistentes.',
+    },
+  },
+  {
+    path: 'componentes',
+    children: [
+      {
+        path: 'button',
+        loadComponent: () =>
+          import('./doc/doc-button/doc-button').then((component) => component.DocButton),
+      },
+      { path: '', pathMatch: 'full', redirectTo: 'button' },
+    ],
+  },
+  { path: '**', redirectTo: 'inicio/install' },
+];

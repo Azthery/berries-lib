@@ -1,11 +1,18 @@
-@for (item of colors; track $index) {
-    <div class="color-item">
-      <div class="color-box" [style.background-color]="item.hex"></div>
+@for (group of colors; track group.name) {
+  <section class="doc-colors__group">
+    <h2 class="doc-colors__group-name">{{ group.name }}</h2>
 
-      <div class="color-info">
-        <!-- <span class="color-name">{{item.nombre}}</span> -->
-        <span class="color-name">{{item.nombre.slice(10, -1)}}</span>
-        <span class="color-hex">{{item.hex}}</span>
-      </div>
+    <div class="doc-colors__row">
+      @for (token of group.tokens; track token.nombre) {
+        <div class="doc-colors__item">
+          <div class="doc-colors__box" [style.background-color]="token.hex"></div>
+
+          <div class="doc-colors__info">
+            <span class="doc-colors__name">{{ token.nombre }}</span>
+            <span class="doc-colors__hex">{{ token.hex }}</span>
+          </div>
+        </div>
+      }
     </div>
+  </section>
 }
