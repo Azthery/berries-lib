@@ -1,3 +1,5 @@
+@use '../../../../../projects/berries-lib/src/lib/assets/tokens/breakpoints' as breakpoint;
+
 .menu-sidebar {
   width: 260px;
   height: 100%;
@@ -49,7 +51,13 @@
   color: #48620f;
 }
 
-@media (max-width: 768px) {
+@media (max-width: breakpoint.$ber-breakpoint-mobile) {
+  .menu-sidebar {
+    width: min(260px, 85vw);
+  }
+}
+
+@media (max-width: breakpoint.$ber-breakpoint-tablet) {
   .menu-sidebar {
     position: fixed;
     left: 0;

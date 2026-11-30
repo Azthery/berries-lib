@@ -1,1 +1,12 @@
-<p>menu works!</p>
+<app-menu-header
+  [sidebarOpen]="sidebarOpen()"
+  (toggleSidebar)="toggleSidebar()"
+/>
+
+<div class="app__layout" [class.app__layout--sidebar-open]="sidebarOpen()">
+  <app-menu-sidebar [open]="sidebarOpen()" />
+
+  <main class="app__content">
+    <ng-content />
+  </main>
+</div>

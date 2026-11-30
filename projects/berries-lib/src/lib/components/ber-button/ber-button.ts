@@ -26,9 +26,7 @@ export class BerButton {
   public bsdSize = input<TButtonSize>('normal');
   public disabled = input<boolean | ''>(false);
 
-  constructor() { 
-    console.log('BerButton loaded');
-  }
+  constructor() {  }
 
 
 }

@@ -1,0 +1,28 @@
+@use '../../../../projects/berries-lib/src/lib/assets/tokens/breakpoints' as breakpoint;
+
+.app__layout {
+  min-height: calc(100vh - 64px);
+  display: grid;
+  grid-template-columns: 0 minmax(0, 1fr);
+  transition: grid-template-columns 180ms ease;
+}
+
+.app__content {
+  min-width: 0;
+  padding: 2rem;
+  background: #f7f8fc;
+  box-sizing: border-box;
+}
+
+@media (min-width: breakpoint.$ber-breakpoint-desktop) {
+  .app__layout--sidebar-open {
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: breakpoint.$ber-breakpoint-tablet) {
+  .app__layout,
+  .app__layout--sidebar-open {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
