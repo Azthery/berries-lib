@@ -1,37 +1,74 @@
 @use "../../assets/tokens/colors" as *;
 
 :host {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     font-family: inherit;
     padding: .5rem 1rem;
-    border-radius: 16px;
-    border: 1px solid $ber-color-blueberry--300;
-    font-weight: 500;
+    border-radius: 2rem;
+    border: 1px solid transparent;
+    font-weight: 600;
+    line-height: 1.5;
+    cursor: pointer;
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+:host(:focus-visible) {
+    outline: 2px solid $ber-color-cloudberry--900;
+    outline-offset: 2px;
 }
 
 // Type
 :host(.bsd-button-type--filled) {
-    background-color: $ber-color-blueberry--100;
-    color: white;
+    background-color: $ber-color-blueberry--500;
+    border-color: $ber-color-blueberry--500;
+    color: $ber-color-white;
+
     &:hover {
-        background-color: $ber-color-blueberry--200;
-        cursor: pointer;
+        background-color: $ber-color-blueberry--700;
+        border-color: $ber-color-blueberry--700;
     }
 }
 
-:host(.bsd-button-type--outline) {
-    
+:host(.bsd-button-type--outlined) {
+    background-color: $ber-color-white;
+    border-color: $ber-color-cranberry--700;
+    color: $ber-color-cranberry--700;
+
+    &:hover {
+        background-color: $ber-color-blueberry--20;
+    }
 }
 
 :host(.bsd-button-type--tonal) {
-    
+    background-color: $ber-color-strawberry--400;
+    border-color: $ber-color-strawberry--200;
+    color: $ber-color-cloudberry--100;
+
+    &:hover {
+        background-color: $ber-color-strawberry--300;
+    }
 }
 
 :host(.bsd-button-type--link) {
-    
+    background-color: transparent;
+    color: $ber-color-blueberry--500;
+    text-decoration: none;
+
+    &:hover {
+        color: $ber-color-blueberry--700;
+        text-decoration: underline;
+    }
 }
 
 :host(.bsd-button-type--simple) {
-    
+    background-color: transparent;
+    color: $ber-color-blackberry--900;
+
+    &:hover {
+        background-color: $ber-color-blackberry--50;
+    }
 }
 
 // Size

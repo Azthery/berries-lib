@@ -1,10 +1,12 @@
 import { Component } from '@angular/core';
-import { BerButton } from '@berries-lib';
+import { CodeButton } from './code/code-button/code-button';
 
 @Component({
   selector: 'doc-button',
-  imports: [BerButton],
+  imports: [CodeButton],
   templateUrl: './doc-button.html',
   styleUrl: './doc-button.scss',
 })
-export class DocButton {}
+export class DocButton {
+
+}

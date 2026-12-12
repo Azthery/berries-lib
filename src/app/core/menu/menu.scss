@@ -25,4 +25,12 @@
   .app__layout--sidebar-open {
     grid-template-columns: minmax(0, 1fr);
   }
+
+  .app__content {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    min-height: inherit;
+  }
 }

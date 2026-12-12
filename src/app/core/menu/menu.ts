@@ -1,4 +1,4 @@
-import { Component, DestroyRef, inject, PLATFORM_ID, signal } from '@angular/core';
+import { Component, DestroyRef, effect, inject, PLATFORM_ID, signal } from '@angular/core';
 import { MenuHeader } from './menu-header/menu-header';
 import { MenuSidebar } from './menu-sidebar/menu-sidebar';
 import { isPlatformBrowser } from '@angular/common';
@@ -12,7 +12,7 @@ const DESKTOP_BREAKPOINT = '(min-width: 1024px)';
   styleUrl: './menu.scss',
 })
 export class Menu {
-  protected readonly sidebarOpen = signal(true);
+  protected readonly sidebarOpen = signal(false);
   private readonly platformId = inject(PLATFORM_ID);
   private readonly destroyRef = inject(DestroyRef);
 
@@ -34,5 +34,14 @@ export class Menu {
 
   protected toggleSidebar(): void {
     this.sidebarOpen.update((open) => !open);
+  }
+
+  private sideBarOpenEffect(): void {
+    effect(() => {
+      const open = this.sidebarOpen();
+      if(open) {
+        console.log('Sidebar is: ', open);
+      }
+    });
   }
 }
