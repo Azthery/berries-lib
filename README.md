@@ -1,88 +1,109 @@
 # Berries
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.9.
+Showcase y documentación de la biblioteca Berries, desarrollado con Angular 20.3.9.
 
-## Development server
+## Requisitos
 
-To start a local development server, run:
+- Node.js compatible con Angular 20 (por ejemplo, 20.19.x, 22.12.x o 24.x).
+- npm, incluido con Node.js.
+- Git para clonar el repositorio.
 
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Comprueba que Node.js y npm estén disponibles:
 
 ```bash
-ng generate component component-name
+node --version
+npm --version
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Consulta las [versiones de Node.js compatibles con Angular](https://angular.dev/reference/versions).
+
+## Instalación rápida
+
+### Windows
+
+1. Instala Node.js desde [nodejs.org](https://nodejs.org/) y Git desde [git-scm.com](https://git-scm.com/), si aún no los tienes.
+2. Abre PowerShell y ejecuta:
+
+```powershell
+npm install -g @angular/cli@20.3.9
+git clone https://github.com/Azthery/berries-lib.git
+cd berries-lib
+npm ci
+```
+
+### Linux
+
+1. Instala una versión compatible de Node.js y Git usando el gestor de paquetes de tu distribución, o instala Node.js desde [nodejs.org](https://nodejs.org/).
+2. Abre una terminal y ejecuta:
 
 ```bash
-ng generate --help
+npm install -g @angular/cli@20.3.9
+git clone https://github.com/Azthery/berries-lib.git
+cd berries-lib
+npm ci
 ```
 
-## Building
+Si tu sistema no permite instalaciones globales de npm, puedes omitir la instalación global de Angular CLI: los comandos del proyecto usan la versión local instalada por `npm ci`.
 
-To build the project run:
+## Ejecutar y visualizar el showcase
+
+Desde la carpeta del proyecto, inicia el servidor de desarrollo:
 
 ```bash
-ng build
+npm start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Abre [http://localhost:4200](http://localhost:4200). La página inicial redirige a la guía de instalación; desde el menú puedes explorar los colores, utilidades y componentes disponibles. El servidor recarga la aplicación cuando cambian los archivos fuente.
 
-## Running unit tests
+## Compilar y desplegar
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Genera la compilación optimizada para producción:
 
 ```bash
-ng test
+npm run build
 ```
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+La aplicación se genera en `dist/berries`, incluyendo el servidor SSR en `dist/berries/server/server.mjs`. Para probar localmente la compilación o ejecutar el showcase en un servidor Node.js:
 
 ```bash
-ng e2e
+npm run serve:ssr:berries
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Abre [http://localhost:4000](http://localhost:4000). En producción, despliega el contenido generado junto con un entorno Node.js compatible y ejecuta el servidor SSR con `npm run serve:ssr:berries` (o directamente con `node dist/berries/server/server.mjs`). El servidor escucha en el puerto `4000` por defecto y acepta la variable de entorno `PORT` para configurar otro puerto.
 
-## Additional Resources
+## Pruebas
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-
-## Library: `berries-lib`
-
-This workspace includes an Angular library generated with Angular 20.
-
-- Location: `projects/berries-lib`
-- Public API: `projects/berries-lib/src/public-api.ts`
-- Build output: `dist/berries-lib`
-
-### Build the library
+Ejecuta las pruebas unitarias con:
 
 ```bash
-npx ng build berries-lib
+npm test
 ```
 
-### Use the library inside the app
+## Biblioteca `berries-lib`
 
-1. Build the library at least once (see above). The workspace `tsconfig.json` maps the import path `berries-lib` to the built output under `dist/`.
-2. Import and use its standalone component in your app:
+Este workspace también incluye una biblioteca Angular:
+
+- Ubicación: `projects/berries-lib`
+- API pública: `projects/berries-lib/src/public-api.ts`
+- Salida de compilación: `dist/berries-lib`
+
+### Compilar la biblioteca
+
+```bash
+npm run build:lib
+```
+
+### Usar la biblioteca dentro de la aplicación
+
+1. Compila la biblioteca al menos una vez.
+2. Importa y usa su componente standalone:
 
 ```ts
 // src/app/app.ts
 import { BerriesLib } from 'berries-lib';
 
 @Component({
-	imports: [BerriesLib]
+  imports: [BerriesLib],
 })
 export class App {}
 ```
@@ -92,24 +113,29 @@ export class App {}
 <lib-berries-lib></lib-berries-lib>
 ```
 
-### Generate library artifacts
+### Generar elementos de la biblioteca
 
-You can scaffold new pieces inside the library project by passing `--project=berries-lib`:
+Indica `--project=berries-lib` al generar componentes o servicios:
 
 ```bash
 npx ng generate component hello --project=berries-lib --export
 npx ng generate service api --project=berries-lib
 ```
 
-The `--export` flag adds the component to the library's public API so it can be imported by consumers.
+La opción `--export` añade el componente a la API pública de la biblioteca.
 
-### Publish the library (optional)
+### Publicar la biblioteca (opcional)
 
-After building, you can publish the library package from `dist/berries-lib` to a registry like npm:
+Después de compilarla, puedes publicar el paquete desde `dist/berries-lib` en un registro como npm:
 
 ```bash
 cd dist/berries-lib
 npm publish --access public
 ```
 
-Make sure you have an npm account and the package name in `projects/berries-lib/package.json` is unique on the registry.
+Necesitas una cuenta de npm y un nombre de paquete único en el registro.
+
+## Recursos
+
+- [Angular CLI: guía y referencia de comandos](https://angular.dev/tools/cli)
+- [Versiones de Node.js compatibles con Angular](https://angular.dev/reference/versions)
