@@ -1,0 +1,24 @@
+<div class="docs-attributes">
+  <table class="docs-attributes__table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Descripcion</th>
+        <th>Type</th>
+        <th>Default</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (attribute of attributes; track attribute.name) {
+        <tr>
+          <td [class.docs-attributes__required]="attribute.requered">
+            {{ attribute.name }}@if (attribute.requered) {<span>*</span>}
+          </td>
+          <td>{{ attribute.description }}</td>
+          <td><code>{{ attribute.type }}</code></td>
+          <td><code>{{ attribute.default }}</code></td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>

@@ -1,11 +1,21 @@
 <article class="doc-button">
-  <h1 class="doc-button__title">Button</h1>
-  <p class="doc-button__description">
-    Botones principales para acciones de alto nivel dentro de la interfaz.
-  </p>
+  <docs-header [doc]="doc"></docs-header>
+  <docs-import [import]="doc.import"></docs-import>
 
   <section class="doc-button__showcase">
     <h2 class="doc-button__showcase-title">Ejemplo</h2>
     <code-button></code-button>
+  </section>
+
+  @for (code of doc.code; track code.url) {
+    <section class="doc-button__code">
+      <h2 class="doc-button__showcase-title">{{ code.name }}</h2>
+      <docs-code [url]="code"></docs-code>
+    </section>
+  }
+
+  <section class="doc-button__attributes">
+    <h2 class="doc-button__showcase-title">Atributos</h2>
+    <docs-attributes [attributes]="doc.attributes"></docs-attributes>
   </section>
 </article>

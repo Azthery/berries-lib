@@ -29,6 +29,11 @@
                 "glob": "**/*",
                 "input": "projects/berries-lib/src/lib/assets",
                 "output": "assets"
+              },
+              {
+                "glob": "**/*",
+                "input": "src/app/doc",
+                "output": "doc"
               }
             ],
             "styles": [

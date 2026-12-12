@@ -1,0 +1,7 @@
+<header class="docs-header">
+  @if (section || doc.section) {
+    <p class="docs-header__section">{{ section || doc.section }}</p>
+  }
+  <h1 class="docs-header__title">{{ doc.title }}</h1>
+  <p class="docs-header__description">{{ doc.description }}</p>
+</header>

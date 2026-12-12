@@ -1,0 +1,33 @@
+<div class="docs-code" [class.docs-code--expanded]="expanded">
+  <div class="docs-code__toolbar">
+    <span class="docs-code__language">{{ language }}</span>
+    <div class="docs-code__actions">
+      @if (hasOverflow()) {
+        <button class="docs-code__expand" type="button" (click)="toggleExpanded()">
+          {{ expanded ? 'Contraer codigo' : 'Expandir codigo' }}
+        </button>
+      }
+      <button class="docs-code__copy" type="button" (click)="copyCode()" [disabled]="!code">
+        {{ copied ? 'Copiado' : 'Copiar' }}
+      </button>
+    </div>
+  </div>
+
+  <div #codeViewport class="docs-code__body">
+    @if (showLineNumbers) {
+      <div class="docs-code__line-numbers" aria-hidden="true">
+        @for (line of lineNumbers; track line) {
+          <span>{{ line }}</span>
+        }
+      </div>
+    }
+
+    <pre #codeContent class="docs-code__pre"><code [attr.data-language]="language" [innerHTML]="highlightedCode"></code></pre>
+  </div>
+
+  @if (errorMessage) {
+    <p class="docs-code__error" role="alert">{{ errorMessage }}</p>
+  } @else if (copyError) {
+    <p class="docs-code__error" role="status">{{ copyError }}</p>
+  }
+</div>

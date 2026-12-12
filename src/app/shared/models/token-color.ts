@@ -1,0 +1,17 @@
+export type TokenColor =
+  | 'attribute'
+  | 'comment'
+  | 'css-property'
+  | 'css-selector'
+  | 'css-value'
+  | 'identifier'
+  | 'keyword'
+  | 'literal'
+  | 'method'
+  | 'number'
+  | 'operator'
+  | 'punctuation'
+  | 'string'
+  | 'tag'
+  | 'tag-delimiter'
+  | 'type';

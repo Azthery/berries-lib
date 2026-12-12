@@ -1,0 +1,28 @@
+@use '../../../../projects/berries-lib/src/lib/assets/tokens/colors' as *;
+
+.docs-header {
+  max-width: 960px;
+  margin-bottom: 2rem;
+
+  &__section {
+    margin: 0 0 0.5rem;
+    color: $ber-doc-header-section;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    margin: 0;
+    color: $ber-doc-header-title;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+  }
+
+  &__description {
+    max-width: 720px;
+    margin: 0.75rem 0 0;
+    color: $ber-doc-header-description;
+    line-height: 1.7;
+  }
+}

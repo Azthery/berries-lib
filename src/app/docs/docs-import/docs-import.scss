@@ -1,0 +1,29 @@
+.docs-import {
+  box-sizing: border-box;
+  overflow-x: auto;
+  padding: 1rem 1.25rem;
+  border: 1px solid #2b2b2b;
+  border-radius: 6px;
+  background: #1e1e1e;
+  color: #d4d4d4;
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  white-space: nowrap;
+
+  &__keyword {
+    color: #c586c0;
+  }
+
+  &__punctuation {
+    color: #d4d4d4;
+  }
+
+  &__symbol {
+    color: #4ec9b0;
+  }
+
+  &__package {
+    color: #ce9178;
+  }
+}
