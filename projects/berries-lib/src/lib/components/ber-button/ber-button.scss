@@ -65,10 +65,9 @@
 :host(.bsd-button-type--simple) {
     background-color: transparent;
     color: $ber-color-blackberry--900;
-
-    &:hover {
-        background-color: $ber-color-blackberry--50;
-    }
+    width: fit-content;
+    height: fit-content;
+    padding: 0;
 }
 
 // Size
