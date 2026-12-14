@@ -9,6 +9,10 @@ export const routes: Routes = [
         path: 'install',
         loadComponent: () =>
           import('./doc/inicio/doc-install/doc-install').then((component) => component.DocInstall),
+        data: {
+          menuSection: 'Inicio',
+          menuTitle: 'Instalación',
+        },
       },
       { path: '', pathMatch: 'full', redirectTo: 'install' },
     ],
@@ -20,6 +24,10 @@ export const routes: Routes = [
         path: 'colors',
         loadComponent: () =>
           import('./doc/assets/doc-colors/doc-colors').then((component) => component.DocColors),
+        data: {
+          menuSection: 'Assets',
+          menuTitle: 'Colores',
+        },
       },
       { path: '', pathMatch: 'full', redirectTo: 'colors' },
     ],
@@ -31,6 +39,8 @@ export const routes: Routes = [
     data: {
       title: 'Utilidades',
       description: 'Funciones y ayudas reutilizables para construir interfaces consistentes.',
+      menuSection: 'Utilidades',
+      menuTitle: 'Utilidades',
     },
   },
   {
@@ -40,11 +50,19 @@ export const routes: Routes = [
         path: 'button',
         loadComponent: () =>
           import('./doc/components/doc-button/doc-button').then((component) => component.DocButton),
+        data: {
+          menuSection: 'Componentes',
+          menuTitle: 'Button',
+        },
       },
       {
         path: 'card',
         loadComponent: () =>
           import('./doc/components/doc-card/doc-card').then((component) => component.DocCard),
+        data: {
+          menuSection: 'Componentes',
+          menuTitle: 'Card',
+        },
       },
       { path: '', pathMatch: 'full', redirectTo: 'button' },
     ],

@@ -20,4 +20,16 @@ describe('MenuSidebar', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should build navigation sections from route metadata', () => {
+    expect(component.sections).toContain(
+      jasmine.objectContaining({
+        title: 'Componentes',
+        links: jasmine.arrayContaining([
+          jasmine.objectContaining({ title: 'Button', url: '/componentes/button' }),
+          jasmine.objectContaining({ title: 'Card', url: '/componentes/card' }),
+        ]),
+      }),
+    );
+  });
 });

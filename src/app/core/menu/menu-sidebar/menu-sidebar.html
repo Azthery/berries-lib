@@ -5,55 +5,19 @@
   [attr.aria-hidden]="!open()"
 >
   <nav class="menu-sidebar__nav" aria-label="Documentación">
-    <section class="menu-sidebar__section">
-      <h2 class="menu-sidebar__section-title">Inicio</h2>
-      <a
-        class="menu-sidebar__link"
-        routerLink="/inicio/install"
-        routerLinkActive="menu-sidebar__link--active"
-      >
-        Instalación
-      </a>
-    </section>
-
-    <section class="menu-sidebar__section">
-      <h2 class="menu-sidebar__section-title">Assets</h2>
-      <a
-        class="menu-sidebar__link"
-        routerLink="/assets/colors"
-        routerLinkActive="menu-sidebar__link--active"
-      >
-        Colores
-      </a>
-    </section>
-
-    <section class="menu-sidebar__section">
-      <h2 class="menu-sidebar__section-title">Utilidades</h2>
-      <a
-        class="menu-sidebar__link"
-        routerLink="/utilidades"
-        routerLinkActive="menu-sidebar__link--active"
-      >
-        Utilidades
-      </a>
-    </section>
-
-    <section class="menu-sidebar__section">
-      <h2 class="menu-sidebar__section-title">Componentes</h2>
-      <a
-        class="menu-sidebar__link"
-        routerLink="/componentes/button"
-        routerLinkActive="menu-sidebar__link--active"
-      >
-        Button
-      </a>
-      <a
-        class="menu-sidebar__link"
-        routerLink="/componentes/card"
-        routerLinkActive="menu-sidebar__link--active"
-      >
-        Card
-      </a>
-    </section>
+    @for (section of sections; track section.title) {
+      <section class="menu-sidebar__section">
+        <h2 class="menu-sidebar__section-title">{{ section.title }}</h2>
+        @for (link of section.links; track link.url) {
+          <a
+            class="menu-sidebar__link"
+            [routerLink]="link.url"
+            routerLinkActive="menu-sidebar__link--active"
+          >
+            {{ link.title }}
+          </a>
+        }
+      </section>
+    }
   </nav>
 </aside>
