@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
 import { CodeButton } from './code/code-button/code-button';
-import { DocsHeader } from '../../docs/docs-header/docs-header';
-import { DocsImport } from '../../docs/docs-import/docs-import';
-import { DocsCodeTabs } from '../../docs/docs-code-tabs/docs-code-tabs';
-import { DocsAttributes } from '../../docs/docs-attributes/docs-attributes';
-import { IDoc } from '../../shared/models/docs';
+import { DocsHeader } from '../../../docs/docs-header/docs-header';
+import { DocsImport } from '../../../docs/docs-import/docs-import';
+import { DocsCodeTabs } from '../../../docs/docs-code-tabs/docs-code-tabs';
+import { DocsAttributes } from '../../../docs/docs-attributes/docs-attributes';
+import { IDoc } from '../../../shared/models/docs';
 
 @Component({
   selector: 'doc-button',

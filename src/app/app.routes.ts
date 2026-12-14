@@ -8,7 +8,7 @@ export const routes: Routes = [
       {
         path: 'install',
         loadComponent: () =>
-          import('./doc/doc-install/doc-install').then((component) => component.DocInstall),
+          import('./doc/inicio/doc-install/doc-install').then((component) => component.DocInstall),
       },
       { path: '', pathMatch: 'full', redirectTo: 'install' },
     ],
@@ -19,7 +19,7 @@ export const routes: Routes = [
       {
         path: 'colors',
         loadComponent: () =>
-          import('./doc/doc-colors/doc-colors').then((component) => component.DocColors),
+          import('./doc/assets/doc-colors/doc-colors').then((component) => component.DocColors),
       },
       { path: '', pathMatch: 'full', redirectTo: 'colors' },
     ],
@@ -27,7 +27,7 @@ export const routes: Routes = [
   {
     path: 'utilidades',
     loadComponent: () =>
-      import('./doc/doc-page/doc-page').then((component) => component.DocPage),
+      import('./doc/utils/doc-page/doc-page').then((component) => component.DocPage),
     data: {
       title: 'Utilidades',
       description: 'Funciones y ayudas reutilizables para construir interfaces consistentes.',
@@ -39,7 +39,7 @@ export const routes: Routes = [
       {
         path: 'button',
         loadComponent: () =>
-          import('./doc/doc-button/doc-button').then((component) => component.DocButton),
+          import('./doc/components/doc-button/doc-button').then((component) => component.DocButton),
       },
       { path: '', pathMatch: 'full', redirectTo: 'button' },
     ],

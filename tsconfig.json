@@ -8,7 +8,8 @@
         "./projects/berries-lib/src/public-api",
         "./dist/berries-lib",
         "./node_modules/berries-lib"
-      ]
+      ],
+      "@docs/*": ["./src/app/docs/*"]
     },
     "strict": true,
     "noImplicitOverride": true,
