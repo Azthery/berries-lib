@@ -1,0 +1,18 @@
+@use "../../assets/tokens/colors" as *;
+
+:host {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1rem;
+  width: fit-content;
+  max-width: 100%;
+  margin: 1rem 0;
+  padding: 1.25rem;
+  color: $ber-color-blackberry--900;
+  background-color: $ber-color-white;
+  border: 1px solid $ber-color-blackberry--50;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px rgba($ber-color-blackberry--900, 0.08);
+}
