@@ -2,13 +2,13 @@ import { Component } from '@angular/core';
 import { CodeButton } from './code/code-button/code-button';
 import { DocsHeader } from '../../docs/docs-header/docs-header';
 import { DocsImport } from '../../docs/docs-import/docs-import';
-import { DocsCode } from '../../docs/docs-code/docs-code';
+import { DocsCodeTabs } from '../../docs/docs-code-tabs/docs-code-tabs';
 import { DocsAttributes } from '../../docs/docs-attributes/docs-attributes';
 import { IDoc } from '../../shared/models/docs';
 
 @Component({
   selector: 'doc-button',
-  imports: [CodeButton, DocsHeader, DocsImport, DocsCode, DocsAttributes],
+  imports: [CodeButton, DocsHeader, DocsImport, DocsCodeTabs, DocsAttributes],
   templateUrl: './doc-button.html',
   styleUrl: './doc-button.scss',
 })

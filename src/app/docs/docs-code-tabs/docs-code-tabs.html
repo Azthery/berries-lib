@@ -1,0 +1,22 @@
+<div class="docs-code-tabs">
+  <div class="docs-code-tabs__list" role="tablist" aria-label="Archivos de ejemplo">
+    @for (code of codes; track code.url; let index = $index) {
+      <button
+        class="docs-code-tabs__tab"
+        [class.docs-code-tabs__tab--active]="selectedIndex === index"
+        [attr.aria-selected]="selectedIndex === index"
+        [attr.tabindex]="selectedIndex === index ? 0 : -1"
+        role="tab"
+        type="button"
+        (click)="selectTab(index)"
+      >
+        {{ code.name }}
+      </button>
+    }
+  </div>
+  <div class="docs-code-tabs__content">
+    @for (code of codes; track code.url; let index = $index) {
+      <docs-code [url]="code" [style.display]="selectedIndex === index ? null : 'none'"></docs-code>
+    }
+  </div>
+</div>
