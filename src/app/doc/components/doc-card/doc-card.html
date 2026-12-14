@@ -1,0 +1,18 @@
+<article class="doc-card">
+  <docs-header [doc]="doc"></docs-header>
+  <docs-import [import]="doc.import"></docs-import>
+
+  <section class="doc-card__showcase">
+    <h2 class="doc-card__showcase-title">Ejemplo</h2>
+    <code-card></code-card>
+  </section>
+
+  <section class="doc-card__code">
+    <docs-code-tabs [codes]="doc.code"></docs-code-tabs>
+  </section>
+
+  <section class="doc-card__attributes">
+    <h2 class="doc-card__showcase-title">Atributos</h2>
+    <docs-attributes [attributes]="doc.attributes"></docs-attributes>
+  </section>
+</article>

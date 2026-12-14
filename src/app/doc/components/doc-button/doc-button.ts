@@ -23,17 +23,17 @@ export class DocButton {
     code: [
       {
         name: 'HTML',
-        url: 'doc/doc-button/code/code-button/code-button.html',
+        url: 'doc/components/doc-button/code/code-button/code-button.html',
         lenguage: 'html',
       },
       {
         name: 'TypeScript',
-        url: 'doc/doc-button/code/code-button/code-button.ts',
+        url: 'doc/components/doc-button/code/code-button/code-button.ts',
         lenguage: 'ts',
       },
       {
         name: 'SCSS',
-        url: 'doc/doc-button/code/code-button/code-button.scss',
+        url: 'doc/components/doc-button/code/code-button/code-button.scss',
         lenguage: 'scss',
       },
     ],

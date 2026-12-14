@@ -81,17 +81,17 @@ export class Doc[[Nombre]] {
     code: [
       {
         name: 'HTML',
-        url: 'doc/doc-[[nombre]]/code/code-[[nombre]]/code-[[nombre]].html',
+        url: 'doc/[[tipo]]/doc-[[nombre]]/code/code-[[nombre]]/code-[[nombre]].html',
         lenguage: 'html',
       },
       {
         name: 'TypeScript',
-        url: 'doc/doc-[[nombre]]/code/code-[[nombre]]/code-[[nombre]].ts',
+        url: 'doc/[[tipo]]/doc-[[nombre]]/code/code-[[nombre]]/code-[[nombre]].ts',
         lenguage: 'ts',
       },
       {
         name: 'SCSS',
-        url: 'doc/doc-[[nombre]]/code/code-[[nombre]]/code-[[nombre]].scss',
+        url: 'doc/[[tipo]]/doc-[[nombre]]/code/code-[[nombre]]/code-[[nombre]].scss',
         lenguage: 'scss',
       },
     ],

@@ -1,0 +1,25 @@
+.doc-card {
+  max-width: 960px;
+  color: #1b2b44;
+}
+
+.doc-card__showcase-title {
+  margin-top: 0;
+}
+
+.doc-card__showcase {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding: 2rem;
+  border: 1px solid #dfe3ed;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.doc-card__code,
+.doc-card__attributes {
+  margin-top: 1.5rem;
+}

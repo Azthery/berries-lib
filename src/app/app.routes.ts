@@ -41,6 +41,11 @@ export const routes: Routes = [
         loadComponent: () =>
           import('./doc/components/doc-button/doc-button').then((component) => component.DocButton),
       },
+      {
+        path: 'card',
+        loadComponent: () =>
+          import('./doc/components/doc-card/doc-card').then((component) => component.DocCard),
+      },
       { path: '', pathMatch: 'full', redirectTo: 'button' },
     ],
   },
