@@ -1,10 +1,12 @@
 import { Component } from '@angular/core';
 import { CodeButton } from './code/code-button/code-button';
-import { DocsHeader } from '../../../core/docs/docs-header/docs-header';
-import { DocsImport } from '../../../core/docs/docs-import/docs-import';
-import { DocsCodeTabs } from '../../../core/docs/docs-code-tabs/docs-code-tabs';
-import { DocsAttributes } from '../../../core/docs/docs-attributes/docs-attributes';
-import { IDoc } from '../../../shared/models/docs';
+import { IDoc } from '@shared/models/docs';
+import { 
+  DocsHeader, 
+  DocsImport,
+  DocsCodeTabs,
+  DocsAttributes 
+} from '@core/docs/docs-module';
 
 @Component({
   selector: 'doc-button',
@@ -13,7 +15,7 @@ import { IDoc } from '../../../shared/models/docs';
   styleUrl: './doc-button.scss',
 })
 export class DocButton {
-  readonly doc: IDoc = {
+  public doc: IDoc = {
     title: 'Button',
     description: 'Botones principales para acciones de alto nivel dentro de la interfaz.',
     section: 'Componentes',

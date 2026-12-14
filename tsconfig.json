@@ -4,6 +4,18 @@
   "compileOnSave": false,
   "compilerOptions": {
     "paths": {
+      "@core/*": [
+        "./src/app/core/*"
+      ],
+      "@shared/*": [
+        "./src/app/shared/*"
+      ],
+      "@inicio/*": [
+        "./src/app/doc/inicio/*"
+      ],
+      "@utils/*": [
+        "./src/app/doc/utils/*"
+      ],
       "@berries-lib": [
         "./projects/berries-lib/src/public-api",
         "./dist/berries-lib",
