@@ -1,5 +1,5 @@
 import { Component, Input } from '@angular/core';
-import { IAttribute } from '../../shared/models/docs';
+import { IAttribute } from '../../../shared/models/docs';
 
 @Component({
   selector: 'docs-attributes,docs-attributoes',

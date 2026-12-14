@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
 import { CodeButton } from './code/code-button/code-button';
-import { DocsHeader } from '../../../docs/docs-header/docs-header';
-import { DocsImport } from '../../../docs/docs-import/docs-import';
-import { DocsCodeTabs } from '../../../docs/docs-code-tabs/docs-code-tabs';
-import { DocsAttributes } from '../../../docs/docs-attributes/docs-attributes';
+import { DocsHeader } from '../../../core/docs/docs-header/docs-header';
+import { DocsImport } from '../../../core/docs/docs-import/docs-import';
+import { DocsCodeTabs } from '../../../core/docs/docs-code-tabs/docs-code-tabs';
+import { DocsAttributes } from '../../../core/docs/docs-attributes/docs-attributes';
 import { IDoc } from '../../../shared/models/docs';
 
 @Component({

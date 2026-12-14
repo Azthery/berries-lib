@@ -1,5 +1,5 @@
 import { Component, Input } from '@angular/core';
-import { IDoc } from '../../shared/models/docs';
+import { IDoc } from '../../../shared/models/docs';
 
 @Component({
   selector: 'docs-header',

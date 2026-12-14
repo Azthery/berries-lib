@@ -8,10 +8,10 @@ import {
   ViewChild,
   ViewEncapsulation,
 } from '@angular/core';
-import { CODE_KEYWORDS, TYPE_DECLARATION_KEYWORDS } from '../../shared/models/code-keywords';
-import { CSS_PROPERTIES } from '../../shared/models/css-properties';
-import type { ICode } from '../../shared/models/docs';
-import type { TokenColor } from '../../shared/models/token-color';
+import { CODE_KEYWORDS, TYPE_DECLARATION_KEYWORDS } from '../../../shared/models/code-keywords';
+import { CSS_PROPERTIES } from '../../../shared/models/css-properties';
+import type { ICode } from '../../../shared/models/docs';
+import type { TokenColor } from '../../../shared/models/token-color';
 
 @Component({
   selector: 'docs-code',

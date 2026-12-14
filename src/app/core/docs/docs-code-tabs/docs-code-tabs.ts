@@ -1,6 +1,6 @@
 import { Component, Input } from '@angular/core';
 import { DocsCode } from '../docs-code/docs-code';
-import type { ICode } from '../../shared/models/docs';
+import type { ICode } from '../../../shared/models/docs';
 
 @Component({
   selector: 'docs-code-tabs',
